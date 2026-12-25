@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nayan-mis.github.io/the-stacks/sitemap.xml

@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "general",
+    "name": "general",
+    "description": "unsorted — anything that doesn't have a home yet",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "slug": "360-360",
+    "name": "360//360",
+    "description": "advanced",
+    "createdAt": "2026-07-14"
+  },
+  {
+    "slug": "book-club",
+    "name": "BOOK CLUB ",
+    "description": "The first rule of book club is ' just fucking read' . Doesn't matter what , it's fine until u read enough and love to read ",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "slug": "to-one-million",
+    "name": "To One million.",
+    "description": "The  ultimate goal  is to make my first $1 million or scale any business to do $1 million ",
+    "createdAt": "2026-07-16"
+  },
+  {
+    "slug": "dashboard-io",
+    "name": "Dashboard.io ",
+    "description": "",
+    "createdAt": "2026-07-19"
+  },
+  {
+    "slug": "mish-systems",
+    "name": "Mish Systems ",
+    "description": "Building a cdn systems to charge AI  and have a solution to the problem of revenue models disrupted due to AI",
+    "createdAt": "2026-07-27"
+  }
+]
